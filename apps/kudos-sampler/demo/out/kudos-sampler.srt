@@ -1,0 +1,95 @@
+1
+00:00:03,201 --> 00:00:06,988
+Peer recognition tools usually reward the loudest voices while
+
+2
+00:00:06,988 --> 00:00:10,531
+quiet and remote colleagues go months without a thank-you.
+
+3
+00:00:10,981 --> 00:00:16,041
+Kudos Sampler stitches every thank-you across a stretched linen embroidery
+
+4
+00:00:16,041 --> 00:00:19,391
+hoop so the whole pattern is visible at a glance.
+
+5
+00:00:20,411 --> 00:00:23,639
+Today immediately highlights six colleagues who have
+
+6
+00:00:23,639 --> 00:00:26,681
+gone forty-five days or more without recognition.
+
+7
+00:00:27,131 --> 00:00:30,982
+Clicking the alert switches to the Unseen gap lens and
+
+8
+00:00:30,982 --> 00:00:34,761
+highlights the pale unsewn margin along the hoop rim.
+
+9
+00:00:35,562 --> 00:00:41,272
+Switching to Reciprocity surfaces braided double-strand knots where pairs have
+
+10
+00:00:41,272 --> 00:00:44,932
+traded three or more kudos each way in sixty days.
+
+11
+00:00:45,382 --> 00:00:47,917
+And the View as switch shifts Today between
+
+12
+00:00:47,917 --> 00:00:51,042
+personal colleague highlights and People lead nudges.
+
+13
+00:00:51,845 --> 00:00:55,472
+Tension calculates the exact sixty-day Gini coefficient
+
+14
+00:00:55,472 --> 00:00:58,835
+across all forty active colleagues, zeros included.
+
+15
+00:00:59,285 --> 00:01:02,382
+It also tracks cross-team reach, flagging Field
+
+16
+00:01:02,382 --> 00:01:06,335
+as inward-looking below the forty-percent cross-team target.
+
+17
+00:01:07,217 --> 00:01:10,546
+In Shuttle, everyone gets five kudos per calendar month
+
+18
+00:01:10,546 --> 00:01:12,967
+and at most two to any single colleague.
+
+19
+00:01:13,417 --> 00:01:17,163
+Sending a thank-you stitches it immediately and offers
+
+20
+00:01:17,163 --> 00:01:20,007
+a ten-minute undo window before it locks.
+
+21
+00:01:20,811 --> 00:01:24,494
+Tap on the shoulder ranks unseen colleagues past thirty days
+
+22
+00:01:24,494 --> 00:01:28,361
+of tenure so leads can prompt thoughtful, specific recognition.
+
+23
+00:01:29,161 --> 00:01:34,745
+Built on Microsoft Fabric Apps, Kudos Sampler turns invisible recognition blind
+
+24
+00:01:34,745 --> 00:01:38,421
+spots into a calm, honest picture of the whole team.
